@@ -1,0 +1,3 @@
+[submodule "cinnamon-on-daytona"]
+	path = cinnamon-on-daytona
+	url = https://github.com/ArchDityaa/cinnamon-on-daytona.git
