@@ -1,0 +1,48 @@
+# Cache & temporary files
+.cache/
+.tmp/
+tmp/
+*.log
+*.pid
+*.lock
+
+# Browser cache
+.chromium/
+.mozilla/
+.config/chromium/
+.config/google-chrome/
+
+# Downloads & media
+Downloads/
+Videos/
+Pictures/
+Music/
+
+# Themes (local user themes)
+.themes/
+.local/share/themes/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# SSH & GPG
+.ssh/
+.gnupg/
+
+# Opencode
+.opencode/
+.local/state/opencode/
+
+# System files
+.Xauthority
+.ICEauthority
+.bash_history
+.bash_logout
+.bashrc
+.profile
+
+# Submodules (handle separately)
+cinnamon-on-daytona/
